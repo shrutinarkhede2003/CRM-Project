@@ -5,12 +5,6 @@ This platform helps businesses manage customers, leads, tasks, and sales pipelin
 
 ---
 
-# Dashboard Preview
-
-![CRM Dashboard](./img10.jpeg)
-
----
-
 # Features
 
 ## User Authentication & Authorization
@@ -126,6 +120,7 @@ CRM-Project/
 | POST | `/api/customers` |
 | PUT | `/api/customers/{id}` |
 | DELETE | `/api/customers/{id}` |
+d:\Shruti Narkhede\Desktop\crm-project\screenshots
 
 ---
 
